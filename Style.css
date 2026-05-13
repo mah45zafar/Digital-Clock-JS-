@@ -1,0 +1,88 @@
+body {
+    height: 100vh;
+    background-color: rgb(191, 15, 15);
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+.clock-container {
+    background-color: #d23333;
+    border-radius: 10px;
+    box-shadow: 10px 10px 20px rgba(0,0,0,0.2);
+    padding: 2%;
+    width: 35%;
+}
+.numbers {
+    background-color: #db6565;
+    padding: 3%;
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+    font-size: 30px;
+    box-shadow: inset 0px 0px 10px rgba(0,0,0,0.2);
+    font-family: 'Orbitron', sans-serif;
+    display: flex;
+    justify-content: space-around;
+}
+.numbers span {
+    color: white;
+    font-size: 30px;
+}
+.day {
+    display: flex;
+    justify-content: center;
+    padding: 4%;
+    gap: 6%;
+    font-size: 17px;
+    color: white;
+}
+.day span {
+    opacity: 0.2;
+    font-family: 'Orbitron', sans-serif;
+}
+.day span.active {
+    opacity: 1;
+    color: #fff;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+/* Media Queries */
+@media (max-width: 992px) {
+    .clock-container {
+        width: 60%;
+        padding: 4%;
+    }
+}
+@media (max-width: 600px) {
+    .clock-container {
+        width: 90%; /* Mobile par clock poori screen cover karay */
+        padding: 6%;
+    }
+
+    .numbers {
+        font-size: 24px; /* Choti screen par font thora chota */
+        flex-wrap: wrap; /* Agar PM jagah nahi le raha to neechay shift ho jaye */
+        gap: 5px;
+    }
+
+    .numbers span {
+        font-size: 24px;
+    }
+
+    .day {
+        font-size: 12px; /* Days ke naam chotay taakay line mein ayen */
+        gap: 4%;
+    }
+
+    #ampm {
+        font-size: 16px;
+    }
+    
+    .date {
+        font-size: 14px;
+        text-align: center;
+        margin-bottom: 10px;
+        color: white;
+        font-family: 'Orbitron', sans-serif;
+    }
+}
